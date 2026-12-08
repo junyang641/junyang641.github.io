@@ -66,7 +66,7 @@ Windows · Autodesk Revit Add-in · Research Software
 
 **[↓ v1.0 설치 파일 다운로드](https://github.com/junyang641/junyang12.github.io/releases/download/Download/SmartWorklog-Revit.Setup.exe)**
 
-위 링크를 클릭하면 Windows 설치 파일을 직접 다운로드할 수 있습니다. [공식 릴리스 안내]({{ repo_url }}/releases/tag/Download)도 확인할 수 있습니다.
+위 링크를 클릭하면 Windows 설치 파일을 직접 다운로드할 수 있습니다.
 
 | 항목 | 정보 |
 | :--- | :--- |
@@ -77,13 +77,13 @@ Windows · Autodesk Revit Add-in · Research Software
 | 설치 파일 | SmartWorklog-Revit.Setup.exe (약 395 MiB) |
 | 이용 조건 | 배포 시 별도 안내 |
 
-[이전 버전 및 전체 다운로드 목록]({{ repo_url }}/releases)
+[이전 버전 및 전체 다운로드 목록]({{(https://github.com/junyang641/junyang12.github.io/releases)}}/releases)
 
-### SketchUp Extension
+### Archive System
 
-**Coming Soon — 개발 예정**
+**Coming Soon — 개발 중**
 
-SketchUp 환경에서 활용할 수 있는 경량 작업일보 시스템으로 확장을 계획하고 있습니다. 현재 다운로드 대상에 포함되지 않습니다.
+현재 아카이브 시스템은 개발 중에 있으며 Revit Add-in과 연계되어 시공관리를 할 수 있도록 준비 중에 있습니다.
 
 ## Installation
 
@@ -109,7 +109,7 @@ SketchUp 환경에서 활용할 수 있는 경량 작업일보 시스템으로 �
 
 버전별 기능 개선, 오류 수정, 호환성 및 설치 관련 변경 사항은 GitHub Releases에서 확인할 수 있습니다.
 
-[전체 업데이트 내역 보기]({{ repo_url }}/releases)
+**[전체 업데이트 내역 보기](https://github.com/junyang641/junyang12.github.io/releases)**
 
 ## Research
 
@@ -118,7 +118,7 @@ SketchUp 환경에서 활용할 수 있는 경량 작업일보 시스템으로 �
 | 항목 | 내용 |
 | :--- | :--- |
 | 개발자 | 박준양 |
-| 소속 | 아주대학교 건설관리연구실 (ICCM Lab) |
+| 소속 | 아주대학교 스마트융합건축학과 건설관리연구실 (ICCM Lab) |
 | 연구 분야 | Construction Management · BIM · Digital Worklog |
 
 [ICCM Lab 소개](https://aucem.ajou.ac.kr/introduction/research/iccm-lab)
