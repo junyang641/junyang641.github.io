@@ -1,20 +1,20 @@
 ---
 layout: default
-title: Smart Worklog for Revit 2026.2
+title: Smart Worklog for Revit
 description: BIM 연계 스마트 작업일보 연구 소프트웨어
 ---
 
-# Smart Worklog for Revit 2026.2
+# Smart Worklog for Revit 
 
 > **BIM 연계 스마트 작업일보 시스템**
 >
 > Revit 기반으로 작업기록 입력, 부재 이력 조회, 전체 작업기록 관리, 아카이브 패키지 생성까지 지원하는 연구용 소프트웨어입니다.
 
-[**⬇ Download for Windows**](https://github.com/junyang641/junyang12.github.io/releases/latest/download/SmartWorklog-Revit.Setup.exe)
+[**⬇ Download for Windows**](https://github.com/junyang641/junyang641.github.io/releases/latest/download/SmartWorklog-Revit.Setup.exe)
 &nbsp;&nbsp;|&nbsp;&nbsp;
-[**📦 All Releases**](https://github.com/junyang641/junyang12.github.io/releases)
+[**📦 All Releases**](https://github.com/junyang641/junyang641.github.io/releases)
 &nbsp;&nbsp;|&nbsp;&nbsp;
-[**🐞 Report Issues**](https://github.com/junyang641/junyang12.github.io/issues)
+[**🐞 Report Issues**](https://github.com/junyang641/junyang642.github.io/issues)
 
 ---
 
@@ -40,7 +40,7 @@ Smart Worklog for Revit은 건설현장의 작업 기록을 표준화하고, BIM
 
 ### 설치 방법
 
-1. Windows에 **Revit 2026.2**가 설치되어 있는지 확인하고 Revit을 종료합니다.
+1. Windows에 **Revit**이 설치되어 있는지 확인하고 Revit을 종료합니다. 권장 버전은 2026.2 버전입니다.
 2. 배포받은 설치 파일을 실행합니다.
 3. `Revit installation folder`를 비워 둔 채 `Install`을 누르면 설치된 Revit을 자동으로 찾습니다.  
    자동으로 찾지 못하면 `Browse...`에서 `Revit.exe`가 있는 폴더를 선택합니다.  
@@ -113,7 +113,7 @@ Smart Worklog for Revit은 건설현장의 작업 기록을 표준화하고, BIM
 | Host Application | Autodesk Revit 2026.2 |
 | Distribution | GitHub Releases |
 
-[**전체 버전 및 릴리스 노트 보기**](https://github.com/junyang641/junyang12.github.io/releases)
+[**전체 버전 및 릴리스 노트 보기**](https://github.com/junyang641/junyang641.github.io/releases)
 
 ---
 
@@ -133,7 +133,7 @@ Smart Worklog for Revit은 건설현장의 작업 기록을 표준화하고, BIM
 
 오류 제보 및 개선 요청은 GitHub Issues를 이용해 주세요.
 
-[**Go to GitHub Issues**](https://github.com/junyang641/junyang12.github.io/issues)
+[**Go to GitHub Issues**](https://github.com/junyang641/junyang641.github.io/issues)
 
 ---
 
