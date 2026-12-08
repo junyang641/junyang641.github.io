@@ -9,7 +9,7 @@ BIM 연계 스마트 작업일보 시스템
 
 ## Official Website
 
-[공식 홈페이지 바로가기](https://junyang641.github.io/junyang12.github.io/)
+[공식 홈페이지 바로가기](https://junyang641.github.io/)
 
 ## Download
 
